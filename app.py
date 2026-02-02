@@ -10,8 +10,8 @@ REDIS_PORT = int(os.environ.get("REDIS_PORT", 6379))
 
 # Connect to Redis container
 redis_client = redis.Redis(
-    host="REDIS_HOST",      # <-- important: NOT localhost
-    port="REDIS_PORT",
+    host=REDIS_HOST,      # <-- important: NOT localhost
+    port=REDIS_PORT,
     decode_responses=True
 )
 
