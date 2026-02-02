@@ -1,12 +1,17 @@
 from flask import Flask
 import redis
+import os 
 
 app = Flask(__name__)
 
+REDIS_HOST = os.environ.get("REDIS_HOST", "redis")
+REDIS_PORT = int(os.environ.get("REDIS_PORT", 6379))
+
+
 # Connect to Redis container
 redis_client = redis.Redis(
-    host="redis",      # <-- important: NOT localhost
-    port=6379,
+    host="REDIS_HOST",      # <-- important: NOT localhost
+    port="REDIS_PORT",
     decode_responses=True
 )
 
