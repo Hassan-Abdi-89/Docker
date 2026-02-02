@@ -4,7 +4,6 @@ import os
 
 app = Flask(__name__)
 
-FLASK_PORT = int(os.environ.get("FLASK_PORT", 5000))
 
 REDIS_HOST = os.environ.get("REDIS_HOST", "redis")
 REDIS_PORT = int(os.environ.get("REDIS_PORT", 6379))
@@ -27,5 +26,6 @@ def count():
     return f"Visit count: {visits}"
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=FLASK_PORT)
+     FLASK_PORT = int(os.environ.get("FLASK_PORT", 5000))
+     app.run(host="0.0.0.0", port=FLASK_PORT)
 
