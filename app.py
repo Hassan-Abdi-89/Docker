@@ -1,4 +1,4 @@
-from flask import Flask
+from flask import Flask, render_template
 import redis
 import os 
 
@@ -18,8 +18,8 @@ redis_client = redis.Redis(
 
 @app.route("/")
 def home():
-    return "<h1>Welcome to Flask + Redis 🚀</h1>"
-
+    visits = redis_client.get("visits") or 0
+    return render_template("index.html", visits=visits)
 @app.route("/count")
 def count():
     visits = redis_client.incr("visits")  # Redis handles counting

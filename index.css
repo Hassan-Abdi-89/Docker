@@ -1,0 +1,109 @@
+/* ---------- Base ---------- */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+    color: #e5e5e5;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------- Container ---------- */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #121212;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(255, 140, 0, 0.15);
+    animation: fadeIn 1s ease-in;
+}
+
+/* ---------- Headings ---------- */
+h1 {
+    text-align: center;
+    color: #ff8c00;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+    animation: glow 2s infinite alternate;
+}
+
+h2 {
+    color: #ffa94d;
+}
+
+/* ---------- Text ---------- */
+.intro {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    background: #181818;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 4px solid #ff8c00;
+    border-radius: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(255, 140, 0, 0.25);
+}
+
+/* ---------- Stats ---------- */
+.stats {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.stats span {
+    display: inline-block;
+    font-size: 3em;
+    color: #ff8c00;
+    font-weight: bold;
+    animation: pulse 1.5s infinite;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    color: #9ca3af;
+    margin-top: 30px;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px rgba(255, 140, 0, 0.4);
+    }
+    to {
+        text-shadow: 0 0 15px rgba(255, 140, 0, 0.9);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.08);
+    }
+    100% {
+        transform: scale(1);
+    }
+}

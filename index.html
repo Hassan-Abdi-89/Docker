@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My DevOps Journey</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 My DevOps Journey</h1>
+
+    <p class="intro">
+        Hi, I’m <strong>Hassan</strong>.  
+        This application is a hands-on DevOps project built to demonstrate
+        real-world infrastructure concepts — not tutorials.
+    </p>
+
+    <div class="card">
+        <h2>🛠 What This App Demonstrates</h2>
+        <ul>
+            <li>Dockerized Flask application</li>
+            <li>Redis for shared state & persistence</li>
+            <li>NGINX as a reverse proxy & load balancer</li>
+            <li>Environment-based configuration</li>
+            <li>Multi-container orchestration with Docker Compose</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>📈 Why This Matters</h2>
+        <p>
+            Instead of relying on global variables, the visit counter uses Redis —
+            the same pattern used in scalable production systems.
+        </p>
+        <p>
+            The app is fronted by NGINX, enabling horizontal scaling and separation
+            of concerns between application and traffic management.
+        </p>
+    </div>
+
+    <div class="stats">
+        <p>👀 Total Visits (Redis-backed):</p>
+        <span>{{ visits }}</span>
+    </div>
+
+    <footer>
+        <p>Built with Docker • Flask • Redis • NGINX</p>
+        <p>Designed for recruiters reviewing real DevOps skills</p>
+    </footer>
+</div>
+
+</body>
+</html>
+ 
